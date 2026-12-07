@@ -1,7 +1,7 @@
 {
   "app-id": "de.z_ray.OptimusUI",
   "runtime": "org.gnome.Platform",
-  "runtime-version": "50",
+  "runtime-version": "51",
   "sdk": "org.gnome.Sdk",
   "command": "optimus-ui",
   "finish-args": [
@@ -9,7 +9,12 @@
     "--socket=fallback-x11",
     "--device=dri",
     "--socket=wayland",
-    "--talk-name=org.freedesktop.Flatpak"
+    "--talk-name=org.freedesktop.Flatpak",
+    "--talk-name=org.gnome.SessionManager",
+    "--talk-name=org.kde.LogoutPrompt",
+    "--talk-name=org.kde.plasmashell",
+    "--talk-name=org.kde.ksmserver",
+    "--talk-name=org.xfce.SessionManager"
   ],
   "modules": [
     {
@@ -20,8 +25,8 @@
         {
           "type": "git",
           "url": "https://codeberg.org/ZRayEntertainment/optimus-ui",
-          "tag": "25.10",
-          "commit": "b812a636e1a14413d869b1956df3afc1ee30b864"
+          "tag": "2.0",
+          "commit": "6d4cd33afd"
         }
       ]
     }
