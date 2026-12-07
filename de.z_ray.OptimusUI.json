@@ -12,7 +12,6 @@
     "--talk-name=org.freedesktop.Flatpak",
     "--talk-name=org.gnome.SessionManager",
     "--talk-name=org.kde.LogoutPrompt",
-    "--talk-name=org.kde.plasmashell",
     "--talk-name=org.kde.ksmserver",
     "--talk-name=org.xfce.SessionManager"
   ],
@@ -25,8 +24,8 @@
         {
           "type": "git",
           "url": "https://codeberg.org/ZRayEntertainment/optimus-ui",
-          "tag": "2.0",
-          "commit": "6d4cd33afd8b60c6ddd49be8557cea75f9bc0c88"
+          "tag": "2.0.1",
+          "commit": "33acfdd804a82bb692549446b4e5f3b31c6f1b3f"
         }
       ]
     }
