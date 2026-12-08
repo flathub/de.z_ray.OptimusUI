@@ -9,11 +9,7 @@
     "--socket=fallback-x11",
     "--device=dri",
     "--socket=wayland",
-    "--talk-name=org.freedesktop.Flatpak",
-    "--talk-name=org.gnome.SessionManager",
-    "--talk-name=org.kde.LogoutPrompt",
-    "--talk-name=org.kde.ksmserver",
-    "--talk-name=org.xfce.SessionManager"
+    "--talk-name=org.freedesktop.Flatpak"
   ],
   "modules": [
     {
@@ -24,8 +20,8 @@
         {
           "type": "git",
           "url": "https://codeberg.org/ZRayEntertainment/optimus-ui",
-          "tag": "26.12",
-          "commit": "298ca7ab68420508b8e28b81cc64859afe4f6271"
+          "tag": "26.12.1",
+          "commit": "331044ea4bf6a4488fe3a315fb4719a33d264cfb"
         }
       ]
     }
