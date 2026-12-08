@@ -1,7 +1,7 @@
 {
   "app-id": "de.z_ray.OptimusUI",
   "runtime": "org.gnome.Platform",
-  "runtime-version": "50",
+  "runtime-version": "51",
   "sdk": "org.gnome.Sdk",
   "command": "optimus-ui",
   "finish-args": [
@@ -20,8 +20,8 @@
         {
           "type": "git",
           "url": "https://codeberg.org/ZRayEntertainment/optimus-ui",
-          "tag": "25.10",
-          "commit": "b812a636e1a14413d869b1956df3afc1ee30b864"
+          "tag": "26.12.3",
+          "commit": "8a29da0fb4f51fdad5fa9220a4a913c768367bb3"
         }
       ]
     }
