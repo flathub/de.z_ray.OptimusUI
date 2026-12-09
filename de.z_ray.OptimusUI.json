@@ -20,8 +20,8 @@
         {
           "type": "git",
           "url": "https://codeberg.org/ZRayEntertainment/optimus-ui",
-          "tag": "26.12.3",
-          "commit": "8a29da0fb4f51fdad5fa9220a4a913c768367bb3"
+          "tag": "26.12.5",
+          "commit": "4ef4a20b920ccda03fc379911482526c33d4fb2f"
         }
       ]
     }
